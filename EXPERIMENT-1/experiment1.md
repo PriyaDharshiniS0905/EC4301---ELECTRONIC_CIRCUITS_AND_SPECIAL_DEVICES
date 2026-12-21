@@ -1,5 +1,5 @@
 # EXP. No.: 1 – V-I CHARACTERISTICS OF ZENER DIODE
-
+**DATE : 00/00/2026**
 ## AIM
 
 To study and plot the forward and reverse V-I characteristics of a Zener diode.

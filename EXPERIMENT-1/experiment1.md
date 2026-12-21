@@ -1,5 +1,5 @@
 # EXPERIMENT : 1 – V-I CHARACTERISTICS OF ZENER DIODE
-**DATE : 00/00/2026**
+
 ## AIM
 
 To study and plot the forward and reverse V-I characteristics of a Zener diode.
@@ -94,7 +94,7 @@ Where:
 
 ## GRAPH (plotted from observed readings)
 
-<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
+<img width="1200" height="825" alt="exp1_zener_vi" src="https://github.com/user-attachments/assets/1a0e0126-f157-4f53-8023-23a067174ce3" />
 
 ## CALCULATIONS
 
